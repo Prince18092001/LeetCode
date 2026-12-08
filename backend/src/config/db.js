@@ -14,13 +14,9 @@ try {
 }
 
 async function main() {
-<<<<<<< HEAD
     await mongoose.connect(process.env.DB_CONNECT_STRING, {
         dbName: process.env.DB_NAME || 'LeetCode'
     });
-=======
-    await mongoose.connect(process.env.DB_CONNECT_STRING);
->>>>>>> origin/main
 }
 
 module.exports = main;

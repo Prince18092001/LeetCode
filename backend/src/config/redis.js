@@ -8,13 +8,8 @@ const redisClient = createClient({
     username: 'default',
     password: process.env.REDIS_PASS,
     socket: {
-<<<<<<< HEAD
         host: 'coastwise-sister-retropolished-13891.db.redis.io',
         port: 10834
-=======
-        host: 'redis-19934.c212.ap-south-1-1.ec2.redns.redis-cloud.com',
-        port: 19934
->>>>>>> origin/main
     }
 });
 
