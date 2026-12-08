@@ -2,23 +2,23 @@
   "rewrites": [
     {
       "source": "/user/:path*",
-      "destination": "http://74.225.195.186:3000/user/:path*"
+      "destination": "https://leetcode-vpbe.onrender.com/user/:path*"
     },
     {
       "source": "/problem/:path*",
-      "destination": "http://74.225.195.186:3000/problem/:path*"
+      "destination": "https://leetcode-vpbe.onrender.com/problem/:path*"
     },
     {
       "source": "/submission/:path*",
-      "destination": "http://74.225.195.186:3000/submission/:path*"
+      "destination": "https://leetcode-vpbe.onrender.com/submission/:path*"
     },
     {
       "source": "/ai/:path*",
-      "destination": "http://74.225.195.186:3000/ai/:path*"
+      "destination": "https://leetcode-vpbe.onrender.com/ai/:path*"
     },
     {
       "source": "/video/:path*",
-      "destination": "http://74.225.195.186:3000/video/:path*"
+      "destination": "https://leetcode-vpbe.onrender.com/video/:path*"
     },
     {
       "source": "/(.*)",
